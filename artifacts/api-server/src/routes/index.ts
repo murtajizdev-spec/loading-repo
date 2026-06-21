@@ -8,6 +8,7 @@ import quizzesRouter from "./quizzes";
 import progressRouter from "./progress";
 import searchRouter from "./search";
 import adminRouter from "./admin";
+import contactRouter from "./contact";
 
 const router: IRouter = Router();
 
@@ -20,5 +21,6 @@ router.use(quizzesRouter);
 router.use(progressRouter);
 router.use(searchRouter);
 router.use(adminRouter);
+router.use(contactRouter);
 
 export default router;
