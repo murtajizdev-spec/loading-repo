@@ -33,3 +33,9 @@ externalPort = 3000
 
 [nix]
 channel = "stable-25_05"
+
+[userenv]
+
+[userenv.shared]
+PORTFOLIO_ADMIN_PASSWORD = "mlifeline123"
+JWT_SECRET = "f8f79755a70b4acae1b7bf95ff16109dea449a248b5558c9b667f85a4fbad84b"

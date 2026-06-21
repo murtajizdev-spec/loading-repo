@@ -9,6 +9,7 @@ import progressRouter from "./progress";
 import searchRouter from "./search";
 import adminRouter from "./admin";
 import contactRouter from "./contact";
+import portfolioAdminRouter from "./portfolioAdmin";
 
 const router: IRouter = Router();
 
@@ -22,5 +23,6 @@ router.use(progressRouter);
 router.use(searchRouter);
 router.use(adminRouter);
 router.use(contactRouter);
+router.use(portfolioAdminRouter);
 
 export default router;
