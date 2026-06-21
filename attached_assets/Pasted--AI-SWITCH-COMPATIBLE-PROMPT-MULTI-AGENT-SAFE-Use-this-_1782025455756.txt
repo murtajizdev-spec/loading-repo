@@ -1,0 +1,360 @@
+
+
+---
+
+# 🧠 AI-SWITCH COMPATIBLE PROMPT (MULTI-AGENT SAFE)
+
+Use this prompt in Replit AI, Cursor, GitHub Copilot Agent, or any other AI coding assistant.
+
+This project is designed to be **AI-agent portable**, meaning I may switch AI tools during development.
+So you must always generate **clean, self-contained, modular code with clear architecture and no hidden dependencies**.
+
+If I later switch to another AI tool, it should be able to continue development immediately using this structure without confusion.
+
+---
+
+# 🔁 CONTEXT CONTINUITY RULE (VERY IMPORTANT)
+
+At the end of every response, always include:
+
+### 1. What you changed
+
+* Short summary of files modified
+
+### 2. Current state of system
+
+* What is completed
+* What is pending
+
+### 3. Next development step
+
+* Exact next task in bullet points
+
+### 4. Handoff block (IMPORTANT)
+
+Generate a section like this:
+
+```plaintext
+AI-CONTEXT-SNAPSHOT
+
+- Project: Next.js 15 Tutorial LMS inside Portfolio
+- Modules completed: ...
+- Active module: ...
+- Current route state: ...
+- Database models created: ...
+- Pending features: ...
+- Next action: ...
+```
+
+This allows ANY other AI (Cursor, Copilot, Replit, ChatGPT) to continue development seamlessly.
+
+---
+
+# 📘 PROJECT: Add Complete Tutorial & Learning Management System (Like W3Schools)
+
+You are a Senior Full Stack Architect.
+
+Extend my existing Next.js 15 portfolio project by adding a full-featured Tutorial & Learning Management System similar to:
+
+* W3Schools
+* GeeksforGeeks
+* freeCodeCamp
+
+The system must integrate seamlessly with existing:
+
+* Design system
+* Animations
+* Theme system
+* Architecture
+* Folder structure
+
+---
+
+# ⚙️ Tech Stack (DO NOT CHANGE)
+
+* Next.js 15 App Router
+* TypeScript
+* Tailwind CSS
+* Shadcn UI
+* Framer Motion
+* GSAP
+* MongoDB
+* Zustand
+
+---
+
+# 🎯 MAIN OBJECTIVE
+
+Build a fully dynamic LMS where admins can manage:
+
+* Programming Languages
+* Courses
+* Chapters
+* Lessons
+* Code Examples
+* Quizzes
+* Assignments
+
+WITHOUT modifying frontend code.
+
+Everything must be CMS-driven.
+
+---
+
+# 🌐 PUBLIC ROUTES
+
+Create:
+
+```plaintext
+/tutorials
+```
+
+Displays all languages and courses.
+
+Examples:
+Python, JavaScript, TypeScript, C, C++, Java, PHP, HTML, CSS, React, Next.js, Node.js, MongoDB, SQL, AI/ML
+
+---
+
+# 🏠 TUTORIAL HOMEPAGE
+
+Must include:
+
+* Search system
+* Category filters
+* Featured tutorials
+* Popular tutorials
+* Recently added
+
+Each course card shows:
+
+* Thumbnail
+* Title
+* Description
+* Lesson count
+* Difficulty
+* Duration
+
+Animations required.
+
+---
+
+# 📚 COURSE STRUCTURE
+
+```plaintext
+Course
+ ├── Chapters
+ │    ├── Lessons
+ │    │     ├── Text
+ │    │     ├── Images
+ │    │     ├── Videos
+ │    │     ├── Code Blocks
+ │    │     ├── Notes
+ │    │     └── Quiz
+```
+
+---
+
+# 📄 LESSON PAGE
+
+Route format:
+
+```plaintext
+/tutorials/[language]/[lesson]
+```
+
+Must include:
+
+* Sidebar navigation
+* Next / Previous buttons
+* Progress tracker
+* Breadcrumbs
+
+---
+
+# ✍️ CONTENT EDITOR (ADMIN)
+
+Admin can create lessons using:
+
+* Rich text editor
+* Markdown support
+* Code blocks with syntax highlighting
+* Media upload
+* Video embed
+* Tables & lists
+
+Supports languages:
+Python, JS, TS, C++, Java, PHP, SQL, HTML, CSS
+
+---
+
+# 💻 INTERACTIVE CODE PLAYGROUND
+
+Each lesson supports:
+
+* Code editor
+* Output panel
+* Explanation section
+* Try-it-yourself mode
+
+Support:
+HTML / CSS / JavaScript
+
+Architecture must be future-ready for backend execution later.
+
+---
+
+# 🧪 QUIZ SYSTEM
+
+Question types:
+
+* MCQ
+* True/False
+* Fill in blanks
+
+Features:
+
+* Instant evaluation
+* Score tracking
+* Progress storage
+
+---
+
+# 🛠 ADMIN PANEL
+
+Route:
+
+```plaintext
+/administrator
+```
+
+Must be protected.
+
+---
+
+# ADMIN CAPABILITIES
+
+* Manage Languages
+* Manage Courses
+* Manage Chapters
+* Manage Lessons
+* Manage Quizzes
+* Manage Assignments
+
+All CRUD operations required.
+
+---
+
+# 📊 ADMIN DASHBOARD UI
+
+Include:
+
+* Overview stats
+* Charts
+* Recent activity
+* Search
+* Filters
+
+---
+
+# 🗄 DATABASE MODELS (MongoDB)
+
+* Language
+* Course
+* Chapter
+* Lesson
+* Quiz
+* Assignment
+* User
+* Progress
+
+Must be scalable and relational.
+
+---
+
+# 🔎 SEARCH SYSTEM
+
+Global search for:
+
+* Courses
+* Lessons
+* Topics
+
+With instant suggestions.
+
+---
+
+# 📈 USER PROGRESS TRACKING
+
+Store:
+
+* Completed lessons
+* Quiz scores
+* Progress per course
+* Last visited lesson
+
+Authentication-ready structure.
+
+---
+
+# 🎨 UI & ANIMATIONS
+
+Must match portfolio style:
+
+* Glassmorphism
+* Framer Motion transitions
+* GSAP scroll animations
+* Dark/light mode
+* Fully responsive
+
+---
+
+# 📁 FOLDER STRUCTURE
+
+```plaintext
+src/
+├── app/
+│   ├── tutorials/
+│   ├── administrator/
+├── components/
+│   ├── tutorials/
+│   ├── admin/
+│   ├── editor/
+├── lib/
+├── models/
+├── actions/
+├── hooks/
+├── types/
+```
+
+---
+
+# 🚀 FINAL OUTPUT REQUIREMENTS
+
+Generate:
+
+1. MongoDB schemas
+2. Admin dashboard
+3. Course management system
+4. Lesson system
+5. Rich text editor
+6. Quiz engine
+7. Search system
+8. Tutorial UI
+9. Responsive design
+10. Production-ready architecture
+
+---
+
+# 🔁 CRITICAL RULE
+
+This system must be:
+
+* Modular
+* CMS-driven
+* Scalable to 1000+ lessons
+* Independent of hardcoded content
+* Easy for ANY AI tool to continue later
+
+---
+
