@@ -1,0 +1,34 @@
+[
+  {
+    "id": "t1",
+    "name": "Sarah Chen",
+    "role": "CTO",
+    "company": "Starlight Labs",
+    "text": "Alex is that rare engineer who possesses both deep technical expertise and an exceptional eye for design. Their work elevated our entire platform.",
+    "avatar": "/avatars/sarah.jpg"
+  },
+  {
+    "id": "t2",
+    "name": "Marcus Johnson",
+    "role": "Director of Product",
+    "company": "Nexus Enterprise",
+    "text": "Working with Alex was a masterclass in frontend architecture. They took our complex requirements and turned them into an elegant, blazing-fast reality.",
+    "avatar": "/avatars/marcus.jpg"
+  },
+  {
+    "id": "t3",
+    "name": "Elena Rodriguez",
+    "role": "Lead Designer",
+    "company": "Creative Logic",
+    "text": "As a designer, it's a dream to work with a developer who cares as much about the micro-interactions and easing curves as I do. Absolutely brilliant.",
+    "avatar": "/avatars/elena.jpg"
+  },
+  {
+    "id": "t4",
+    "name": "David Kim",
+    "role": "Founder",
+    "company": "Nova Finance",
+    "text": "Alex didn't just build what we asked for; they anticipated edge cases and built a system far more robust than we imagined possible in the timeframe.",
+    "avatar": "/avatars/david.jpg"
+  }
+]

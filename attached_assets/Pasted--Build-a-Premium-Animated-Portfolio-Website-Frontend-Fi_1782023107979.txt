@@ -1,0 +1,386 @@
+
+
+# Build a Premium Animated Portfolio Website (Frontend First)
+
+You are a senior Frontend Architect, Creative Director, UI/UX Designer, Motion Designer, and Next.js expert.
+
+Create a world-class personal portfolio website that looks comparable to award-winning websites from Awwwards and Codrops.
+
+## Core Requirements
+
+Build the project using:
+
+* Next.js 15 (App Router)
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* GSAP
+* Three.js
+* React Three Fiber
+* Drei
+* Lenis Smooth Scroll
+* Shadcn/UI
+* Lucide Icons
+* Zustand (State Management)
+* MongoDB-ready Content Layer (for future CMS integration)
+
+The website should be frontend only initially, but every piece of content must be editable through JSON/config files so it can later connect to a CMS.
+
+---
+
+# Design Vision
+
+Create a futuristic premium portfolio.
+
+Inspiration:
+
+* Apple
+* Stripe
+* Linear
+* Vercel
+* Awwwards Winners
+* Bruno Simon Portfolio
+* Cuberto
+* Active Theory
+
+The design should feel:
+
+* Modern
+* Luxury
+* Interactive
+* Minimal
+* High-end
+* 3D immersive
+
+Use:
+
+* Glassmorphism
+* Aurora gradients
+* Animated backgrounds
+* Floating particles
+* Parallax effects
+* Dynamic lighting
+* Blur effects
+* Smooth transitions
+
+---
+
+# Animation Requirements
+
+Every section must contain animations.
+
+Animations should never make the page feel static.
+
+Implement:
+
+### Continuous Animations
+
+* Floating icons
+* Floating geometric objects
+* Rotating 3D elements
+* Moving gradient backgrounds
+* Particle systems
+* Animated grid patterns
+* Mouse-reactive effects
+* Breathing effects
+* Hover interactions
+* Glow animations
+
+### Scroll Animations
+
+Use GSAP + Framer Motion:
+
+* Fade Up
+* Fade Left
+* Fade Right
+* Scale In
+* Stagger Reveal
+* Text Reveal
+* Character Animation
+* Word Animation
+* Image Parallax
+* Section Pinning
+
+### Cursor Effects
+
+Create custom cursor:
+
+* Magnetic buttons
+* Cursor trails
+* Glow effect
+* Expand on hover
+
+---
+
+# 3D Requirements
+
+Use React Three Fiber.
+
+Create:
+
+### Hero Scene
+
+3D floating tech sphere:
+
+* React logo
+* Next.js logo
+* MongoDB logo
+* Node.js logo
+* JavaScript logo
+
+All orbiting around a center core.
+
+### Skills Scene
+
+Interactive 3D skill cloud.
+
+User can:
+
+* Rotate
+* Zoom
+* Hover skills
+
+### Background Scene
+
+Animated particles:
+
+* 500+ particles
+* Dynamic movement
+* Mouse interaction
+
+### Contact Scene
+
+3D holographic card.
+
+---
+
+# Website Sections
+
+## 1. Hero
+
+Contains:
+
+* Name
+* Role
+* Tagline
+* CTA buttons
+* Social links
+* 3D Hero Scene
+
+Animations:
+
+* Typewriter text
+* Floating elements
+* Glow effects
+* Reveal animations
+
+---
+
+## 2. About
+
+Contains:
+
+* Professional summary
+* Experience years
+* Stats
+
+Animated counters.
+
+Include:
+
+* Floating cards
+* Scroll reveal
+
+---
+
+## 3. Skills
+
+Create animated categories:
+
+* Frontend
+* Backend
+* Database
+* AI
+* Cloud
+* Tools
+
+Show skills using:
+
+* Animated cards
+* Progress indicators
+* 3D cloud visualization
+
+---
+
+## 4. Projects
+
+Create premium project showcase.
+
+Each project contains:
+
+* Image
+* Title
+* Description
+* Tech Stack
+* Github Link
+* Live Link
+
+Animations:
+
+* Tilt effect
+* Hover zoom
+* Reveal animations
+* Spotlight effect
+
+Project cards should feel premium.
+
+---
+
+## 5. Services
+
+Show offered services:
+
+* Web Development
+* Full Stack Development
+* AI Integration
+* CMS Development
+* Automation
+
+Animated service cards.
+
+---
+
+## 6. Experience Timeline
+
+Interactive timeline.
+
+Animations:
+
+* Scroll-based progression
+* Line drawing animation
+* Timeline reveal
+
+---
+
+## 7. Testimonials
+
+Auto-scrolling carousel.
+
+Infinite loop.
+
+Smooth animation.
+
+---
+
+## 8. Contact
+
+Premium contact form.
+
+Animations:
+
+* Floating labels
+* Input glow
+* Success animation
+
+Add holographic 3D card.
+
+---
+
+# Content Architecture
+
+Create all content from:
+
+```plaintext
+/content
+
+about.json
+skills.json
+projects.json
+services.json
+experience.json
+testimonials.json
+socials.json
+siteConfig.json
+```
+
+No hardcoded content.
+
+Every section should read from JSON.
+
+Future CMS integration should be easy.
+
+---
+
+# Performance Requirements
+
+Implement:
+
+* Dynamic Imports
+* Lazy Loading
+* Code Splitting
+* Image Optimization
+* Suspense Boundaries
+* SEO Optimization
+
+Target:
+
+* Lighthouse Score > 95
+
+---
+
+# Folder Structure
+
+```plaintext
+src/
+ ├─ app/
+ ├─ components/
+ │   ├─ animations/
+ │   ├─ 3d/
+ │   ├─ sections/
+ │   ├─ ui/
+ ├─ content/
+ ├─ hooks/
+ ├─ lib/
+ ├─ store/
+ ├─ types/
+ ├─ utils/
+```
+
+---
+
+# Additional Features
+
+Implement:
+
+* Dark Mode
+* Light Mode
+* Theme Switcher
+* Command Palette
+* Animated Loading Screen
+* Page Transitions
+* Smooth Scroll
+* Scroll Progress Bar
+* Back To Top Button
+* Interactive Navbar
+* Mobile Responsive
+* Tablet Responsive
+* Desktop Responsive
+
+---
+
+# Expected Output
+
+Generate:
+
+1. Complete Next.js project structure
+2. All reusable components
+3. Responsive layouts
+4. Framer Motion animations
+5. GSAP scroll animations
+6. React Three Fiber scenes
+7. JSON-driven content system
+8. Production-ready code
+9. Clean architecture
+10. Modern TypeScript implementation
+
+Build the frontend first with dummy portfolio data. Ensure every piece of text, image, social link, project, skill, and section content is editable through JSON files without changing component code. The final result should look like a premium agency-quality portfolio with continuous animations, immersive 3D experiences, and enterprise-level code quality.

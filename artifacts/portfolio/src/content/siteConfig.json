@@ -1,0 +1,11 @@
+{
+  "name": "Alex Vance",
+  "title": "Senior Full-Stack Engineer",
+  "roles": ["Full-Stack Engineer", "Creative Developer", "Tech Lead"],
+  "tagline": "Building immersive digital experiences at the intersection of design and engineering.",
+  "email": "hello@alexvance.dev",
+  "meta": {
+    "description": "Portfolio of Alex Vance, Senior Full-Stack Engineer",
+    "keywords": "portfolio, developer, full-stack, react, threejs, creative coding"
+  }
+}

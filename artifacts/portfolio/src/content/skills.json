@@ -1,0 +1,18 @@
+[
+  {
+    "category": "Frontend",
+    "items": ["React", "Next.js", "TypeScript", "Three.js", "GSAP", "Tailwind CSS", "Framer Motion"]
+  },
+  {
+    "category": "Backend",
+    "items": ["Node.js", "Express", "Python", "Go", "PostgreSQL", "MongoDB", "Redis", "GraphQL"]
+  },
+  {
+    "category": "Cloud & DevOps",
+    "items": ["AWS", "Docker", "Kubernetes", "CI/CD", "Vercel", "Terraform"]
+  },
+  {
+    "category": "Creative & AI",
+    "items": ["WebGL", "Shaders", "OpenAI API", "LangChain", "Figma", "Blender"]
+  }
+]

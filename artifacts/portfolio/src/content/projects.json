@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Quantum Dashboard",
+    "description": "A high-performance real-time analytics dashboard processing millions of events per second with WebGL visualizations.",
+    "tech": ["React", "Three.js", "Go", "WebSocket"],
+    "github": "https://github.com",
+    "live": "https://example.com",
+    "image": "/projects/quantum.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Nebula AI Platform",
+    "description": "An enterprise AI orchestration platform allowing seamless integration of multiple LLMs with visual node-based workflows.",
+    "tech": ["Next.js", "Python", "OpenAI", "PostgreSQL"],
+    "github": "https://github.com",
+    "live": "https://example.com",
+    "image": "/projects/nebula.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Aura Design System",
+    "description": "A comprehensive, accessible, and deeply customizable React component library used by over 50 internal applications.",
+    "tech": ["TypeScript", "React", "Framer Motion", "Storybook"],
+    "github": "https://github.com",
+    "live": "https://example.com",
+    "image": "/projects/aura.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Nova Finance",
+    "description": "Decentralized finance protocol interface featuring complex data tables, real-time charts, and secure wallet integration.",
+    "tech": ["React", "Ethers.js", "TailwindCSS", "Node.js"],
+    "github": "https://github.com",
+    "live": "https://example.com",
+    "image": "/projects/nova.jpg"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s1",
+    "title": "Frontend Engineering",
+    "description": "Building pixel-perfect, highly performant web interfaces with React, Next.js, and modern CSS architectures.",
+    "icon": "Code2"
+  },
+  {
+    "id": "s2",
+    "title": "Backend Architecture",
+    "description": "Designing scalable, secure, and robust APIs and microservices using Node.js, Go, and Python.",
+    "icon": "Server"
+  },
+  {
+    "id": "s3",
+    "title": "Creative Development",
+    "description": "Crafting immersive 3D experiences, advanced animations, and interactive data visualizations.",
+    "icon": "Wand2"
+  },
+  {
+    "id": "s4",
+    "title": "AI Integration",
+    "description": "Implementing LLMs, RAG pipelines, and intelligent features into production applications.",
+    "icon": "BrainCircuit"
+  },
+  {
+    "id": "s5",
+    "title": "Technical Leadership",
+    "description": "Guiding teams, establishing engineering standards, and architecting complex systems from ground up.",
+    "icon": "Users"
+  }
+]

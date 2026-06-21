@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e1",
+    "company": "Starlight Labs",
+    "role": "Staff Software Engineer",
+    "period": "2021 — Present",
+    "description": "Leading the core platform team in building next-generation creative tools. Architected the shift to a micro-frontend architecture.",
+    "achievements": [
+      "Reduced initial load time by 60% via strategic code splitting",
+      "Mentored a team of 8 engineers across 3 time zones",
+      "Introduced WebGL capabilities for real-time video processing"
+    ]
+  },
+  {
+    "id": "e2",
+    "company": "Nexus Enterprise",
+    "role": "Senior Frontend Developer",
+    "period": "2018 — 2021",
+    "description": "Spearheaded the development of their flagship analytics dashboard used by Fortune 500 companies.",
+    "achievements": [
+      "Built a custom WebGL charting library handling 1M+ data points",
+      "Established company-wide accessibility standards (WCAG 2.1 AA)",
+      "Migrated legacy monolithic frontend to React/TypeScript"
+    ]
+  },
+  {
+    "id": "e3",
+    "company": "Creative Logic",
+    "role": "Full-Stack Developer",
+    "period": "2015 — 2018",
+    "description": "Developed bespoke web applications and interactive campaigns for international brands.",
+    "achievements": [
+      "Delivered 30+ production applications on tight deadlines",
+      "Won 2 Awwwards for interactive campaign websites",
+      "Implemented automated CI/CD pipelines reducing deployment time"
+    ]
+  }
+]
