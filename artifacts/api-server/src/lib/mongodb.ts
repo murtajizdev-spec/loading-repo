@@ -11,11 +11,11 @@ export async function connectMongo(): Promise<void> {
     return;
   }
   try {
-    await mongoose.connect(uri);
+    await mongoose.connect(uri, { serverSelectionTimeoutMS: 8000 });
     isConnected = true;
     logger.info("MongoDB connected");
   } catch (err) {
-    logger.error({ err }, "Failed to connect to MongoDB");
+    logger.error({ err }, "Failed to connect to MongoDB — check MONGODB_URI");
   }
 }
 

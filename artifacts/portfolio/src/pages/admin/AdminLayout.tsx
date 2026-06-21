@@ -48,16 +48,18 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           {NAV.map(({ label, href, icon: Icon }) => {
             const active = location === href || (href !== "/admin" && location.startsWith(href));
             return (
-              <Link key={href} href={href}>
-                <a className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all ${
+              <Link
+                key={href}
+                href={href}
+                className={`flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all ${
                   active
                     ? "bg-cyan-500/15 text-cyan-400 border border-cyan-500/20"
                     : "text-gray-400 hover:text-white hover:bg-gray-800"
-                }`}>
-                  <Icon size={16} />
-                  {label}
-                  {active && <ChevronRight size={14} className="ml-auto" />}
-                </a>
+                }`}
+              >
+                <Icon size={16} />
+                {label}
+                {active && <ChevronRight size={14} className="ml-auto" />}
               </Link>
             );
           })}
@@ -67,6 +69,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
           <a
             href="/"
             target="_blank"
+            rel="noreferrer"
             className="flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-gray-400 hover:text-white hover:bg-gray-800 transition-all"
           >
             <ExternalLink size={16} />
