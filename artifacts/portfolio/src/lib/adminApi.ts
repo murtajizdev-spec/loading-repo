@@ -5,6 +5,10 @@ function authHeaders(): HeadersInit {
   return token ? { Authorization: `Bearer ${token}`, "Content-Type": "application/json" } : { "Content-Type": "application/json" };
 }
 
+export function getAuthHeaders(): HeadersInit {
+  return authHeaders();
+}
+
 export async function adminLogin(password: string): Promise<string> {
   const res = await fetch(`${BASE}/portfolio-admin/login`, {
     method: "POST",
@@ -65,3 +69,12 @@ export async function adminDeleteMessage(id: number): Promise<void> {
     headers: authHeaders(),
   });
 }
+
+export const adminApi = {
+  getContent: adminGetContent,
+  saveContent: adminSaveContent,
+  getStats: adminGetStats,
+  getMessages: adminGetMessages,
+  markRead: adminMarkRead,
+  deleteMessage: adminDeleteMessage,
+};

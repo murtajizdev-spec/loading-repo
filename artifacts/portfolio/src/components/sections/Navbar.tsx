@@ -1,20 +1,19 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useScrollProgress } from '@/hooks/useScrollProgress';
-import siteConfig from '@/content/siteConfig.json';
 import { Menu, X } from 'lucide-react';
 import { useCursorStore } from '@/store/cursorStore';
+import { usePortfolioContent } from '@/context/PortfolioContentContext';
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const scrollProgress = useScrollProgress();
   const { setHovered } = useCursorStore();
+  const { siteConfig } = usePortfolioContent();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
@@ -24,6 +23,7 @@ export function Navbar() {
     { name: 'Skills', href: '#skills' },
     { name: 'Projects', href: '#projects' },
     { name: 'Experience', href: '#experience' },
+    { name: 'Blog', href: '/blog' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -33,9 +33,7 @@ export function Navbar() {
         initial={{ y: -100 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled ? 'py-4 glass-panel' : 'py-6 bg-transparent'
-        }`}
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'py-4 glass-panel' : 'py-6 bg-transparent'}`}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
           <a
@@ -61,22 +59,17 @@ export function Navbar() {
             ))}
           </nav>
 
-          <button
-            className="md:hidden text-foreground"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          >
+          <button className="md:hidden text-foreground" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
         </div>
 
-        {/* Scroll Progress Bar */}
         <motion.div
           className="absolute bottom-0 left-0 h-[1px] bg-gradient-to-r from-primary via-secondary to-accent"
           style={{ width: `${scrollProgress * 100}%` }}
         />
       </motion.header>
 
-      {/* Mobile Menu */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
@@ -87,12 +80,7 @@ export function Navbar() {
           >
             <div className="flex flex-col gap-6">
               {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="text-2xl font-bold text-foreground"
-                >
+                <a key={link.name} href={link.href} onClick={() => setMobileMenuOpen(false)} className="text-2xl font-bold text-foreground">
                   {link.name}
                 </a>
               ))}
