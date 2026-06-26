@@ -2,18 +2,18 @@ import { Suspense, lazy, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Canvas } from '@react-three/fiber';
 import { ArrowRight, Github, Linkedin, Twitter } from 'lucide-react';
-import siteConfig from '@/content/siteConfig.json';
-import socials from '@/content/socials.json';
 import { TextReveal } from '@/components/animations/TextReveal';
 import { FadeUp } from '@/components/animations/FadeUp';
 import { useCursorStore } from '@/store/cursorStore';
 import { useWebGL } from '@/hooks/useWebGL';
+import { usePortfolioContent } from '@/context/PortfolioContentContext';
 
 const ParticleField = lazy(() => import('@/components/3d/ParticleField'));
 const HeroScene = lazy(() => import('@/components/3d/HeroScene'));
 
 export function Hero() {
   const { setHovered } = useCursorStore();
+  const { siteConfig, socials } = usePortfolioContent();
   const [roleIndex, setRoleIndex] = useState(0);
   const webglSupported = useWebGL();
 
@@ -22,7 +22,7 @@ export function Hero() {
       setRoleIndex((prev) => (prev + 1) % siteConfig.roles.length);
     }, 3000);
     return () => clearInterval(interval);
-  }, []);
+  }, [siteConfig.roles.length]);
 
   return (
     <section id="hero" className="relative min-h-screen w-full flex items-center justify-center overflow-hidden pt-20">
@@ -89,8 +89,8 @@ export function Hero() {
           </FadeUp>
 
           <FadeUp delay={1.0} className="flex flex-wrap items-center gap-4">
-            <a 
-              href="#projects" 
+            <a
+              href="#projects"
               className="group flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-full hover:bg-primary/90 transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,168,255,0.4)]"
               onMouseEnter={() => setHovered(true, "VIEW")}
               onMouseLeave={() => setHovered(false)}
@@ -98,8 +98,8 @@ export function Hero() {
               View Work
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </a>
-            <a 
-              href="#contact" 
+            <a
+              href="#contact"
               className="flex items-center gap-2 px-8 py-4 bg-transparent border border-white/20 text-foreground font-semibold rounded-full hover:bg-white/5 transition-all duration-300"
               onMouseEnter={() => setHovered(true)}
               onMouseLeave={() => setHovered(false)}

@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Lenis from "lenis";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
+import { PortfolioContentProvider } from "@/context/PortfolioContentContext";
 import AdminLogin from "@/pages/admin/AdminLogin";
 import AdminDashboard from "@/pages/admin/AdminDashboard";
 import AdminMessages from "@/pages/admin/AdminMessages";
@@ -65,9 +66,11 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <LenisWrapper>
-            <Router />
-          </LenisWrapper>
+          <PortfolioContentProvider>
+            <LenisWrapper>
+              <Router />
+            </LenisWrapper>
+          </PortfolioContentProvider>
         </WouterRouter>
         <Toaster />
       </TooltipProvider>
